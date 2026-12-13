@@ -1,0 +1,24 @@
+{
+  "audit_id": "browsecomp-audit-2026",
+  "release_version": "1.0.1",
+  "verified_date": "2026-12-10",
+  "canary_compliant": true,
+  "contains_verbatim_prompts": false,
+  "contains_plaintext_answers": false,
+  "population_N": 1266,
+  "sample_N": 100,
+  "stratum_a_probability_n": 60,
+  "stratum_b_targeted_n": 40,
+  "defective_rows_exported": 57,
+  "pop_any_defect_pct": 51.9,
+  "pop_any_defect_ci95_pct": [
+    39.1,
+    64.7
+  ],
+  "pop_substantive_defect_pct": 50.2,
+  "pop_substantive_defect_ci95_pct": [
+    37.4,
+    62.9
+  ],
+  "contains_prompt_paraphrases": false
+}

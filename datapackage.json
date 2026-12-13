@@ -1,0 +1,101 @@
+{
+  "profile": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "browsecomp-audit-2026",
+  "title": "BrowseComp Metadata-Only Defect Audit (2026)",
+  "version": "1.0.1",
+  "created": "2026-12-12",
+  "description": "Hash-keyed classification metadata and overlay; benchmark text and clues withheld.",
+  "homepage": "https://simoneresearch.com/errata/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Jonathan Simone",
+      "organization": "Simone Systems Research",
+      "role": "author"
+    }
+  ],
+  "resources": [
+    {
+      "name": "ai_colophon.md",
+      "path": "AI_COLOPHON.md",
+      "mediatype": "text/markdown",
+      "bytes": 842,
+      "hash": "sha256:df53c13d4c71a79c8510f5a9d61e48ec649e0d910dedf34eaafe627724a46b1f"
+    },
+    {
+      "name": "benign_exclusions.md",
+      "path": "BENIGN_EXCLUSIONS.md",
+      "mediatype": "text/markdown",
+      "bytes": 296,
+      "hash": "sha256:26969dedfc16448c3d092dc3515b8b4057da3e2d16e8a70bafa2b82065e5eb37"
+    },
+    {
+      "name": "citation.cff",
+      "path": "CITATION.cff",
+      "mediatype": "text/yaml",
+      "bytes": 293,
+      "hash": "sha256:d738b8ee0a0ba24571a12cff68ac6947e9952f88c680aff8adf89a9801399165"
+    },
+    {
+      "name": "disputed.md",
+      "path": "DISPUTED.md",
+      "mediatype": "text/markdown",
+      "bytes": 714,
+      "hash": "sha256:00fb66a9f28d8ae2eab9998e1b1cad2d576764cb51727f48d4ffe373bd26c426"
+    },
+    {
+      "name": "errata_rows.jsonl",
+      "path": "errata_rows.jsonl",
+      "mediatype": "application/x-ndjson",
+      "bytes": 59977,
+      "hash": "sha256:e29507b98c5dcebc39fa29c284af3220193e53fd23ac591afe9fea2f86771700"
+    },
+    {
+      "name": "license",
+      "path": "LICENSE",
+      "mediatype": "application/octet-stream",
+      "bytes": 18657,
+      "hash": "sha256:9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "name": "license-code.txt",
+      "path": "LICENSE-CODE.txt",
+      "mediatype": "text/plain",
+      "bytes": 1189,
+      "hash": "sha256:1992c13b234eb0c7069fb2a7da1277d18048dfa2d04924f0b94a9df2457a81c3"
+    },
+    {
+      "name": "overlay_browsecomp.jsonl",
+      "path": "overlay_browsecomp.jsonl",
+      "mediatype": "application/x-ndjson",
+      "bytes": 18034,
+      "hash": "sha256:316865dd4f8dd2cfdceb78f99279f9ebb1c4ff8187fd3d3756ae31424172ad60"
+    },
+    {
+      "name": "readme.md",
+      "path": "README.md",
+      "mediatype": "text/markdown",
+      "bytes": 2244,
+      "hash": "sha256:5455961659362e5a4c25d7d508bbe299cddf4595f146060ee49756e6cb29a973"
+    },
+    {
+      "name": "scripts-check_public_export.py",
+      "path": "scripts/check_public_export.py",
+      "mediatype": "application/octet-stream",
+      "bytes": 4906,
+      "hash": "sha256:23b46ef4a0d0bb7652af82b97fb6d35cd36857f8b241a8a4455ec2adf8ca344c"
+    },
+    {
+      "name": "summary.json",
+      "path": "summary.json",
+      "mediatype": "application/json",
+      "bytes": 575,
+      "hash": "sha256:e2800fbd8637bb127f280598e3bf75865ac8ea5500b15c8d1648957b2e98710d"
+    }
+  ]
+}

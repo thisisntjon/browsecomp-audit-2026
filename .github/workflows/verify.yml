@@ -1,0 +1,20 @@
+name: Verify Checksums
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-sha256:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify SHA256SUMS.txt
+        run: sha256sum -c SHA256SUMS.txt
+      - name: Check metadata-only export boundary
+        run: python scripts/check_public_export.py
